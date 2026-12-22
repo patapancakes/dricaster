@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"net/netip"
 
-	"github.com/patapancakes/sslspoof"
+	"github.com/patapancakes/minissl"
 )
 
 func main() {
@@ -17,7 +17,7 @@ func main() {
 	addr := flag.String("addr", "0.0.0.0:443", "address to listen on")
 	flag.Parse()
 
-	l, err := sslspoof.NewListener(*addr, "auth01.dricas.com", true)
+	l, err := minissl.NewListener(*addr, "auth01.dricas.com", true)
 	if err != nil {
 		panic(err)
 	}

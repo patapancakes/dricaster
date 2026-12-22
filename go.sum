@@ -1,2 +1,2 @@
-github.com/patapancakes/sslspoof v0.0.0-20261003221838-31425aa422d1 h1:QfWyxkczsJV7/6ENw8K5cmdHq5riM2r/vRAwsFbybyg=
-github.com/patapancakes/sslspoof v0.0.0-20261003221838-31425aa422d1/go.mod h1:iGFFiohGP4dOCrGbLVLVK5CBX5TJAWX/0YG0l8zvLvM=
+github.com/patapancakes/minissl v0.0.0-20261222093827-417a0e9103e7 h1:VxloERT6wmPaIvD+/qlh9Ulte9gwDskSfgA+zF6ZcGg=
+github.com/patapancakes/minissl v0.0.0-20261222093827-417a0e9103e7/go.mod h1:Ud8cl3XRdUkpBG6eS93xS1m6I1WE3bN5wWZ2DwzabjQ=
